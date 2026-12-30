@@ -14,6 +14,12 @@ permalink: /publications/
     Joe Bak-Coleman, Richard Mann, *et al.*. [link](https://osf.io/preprints/socarxiv/rkyf7_v1){:target="\_blank"}
 
  
+### 2027
+
+* **The unintended consequences of large language models as a labor-augmenting technology in science**
+  
+    Eamon Duede, KG, M. J. Crockett, and Carl T. Bergstrom. _PNAS_ 124(1):e2625657124.  [link](https://www.pnas.org/doi/10.1073/pnas.2625657124){:target="\_blank"}
+
 ### 2026
 
 * **Incorporating climate-driven disturbance shifts in population models reveals non-additive dynamics**
